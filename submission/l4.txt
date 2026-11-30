@@ -1,0 +1,17 @@
+=== DEPLOY v1 (2026-11-30T18:40:06Z) ===
+Apply complete! Resources: 15 added, 0 changed, 0 destroyed.
+Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
+Deployed v1 (sha256:cd02eb2bf1ae022b73edce3a8cb56f71d6a5af4978219ad87ce70c887588df39). Run aws/lab.sh endpoint to get the task URL.
+=== VERIFY after v1 ===
+DAY16_SMOKE {"status": "ok", "version": "v1", "model": "claude-haiku-5-5", "provider": "claude", "request_id": "86f600be268741f0a115b9e612024dc1", "reply": "Theo ghi chú Day 16, chatbot được triển khai theo luồng: đóng gói container, lưu image, chạy dịch vụ, rồi thu thập log. Ghi chú nêu các thành phần tương ứng cho từng nền tảng:\n\n- **AWS:** ECR lưu image, ECS lập lịch c
+=== DEPLOY v2 (2026-11-30T18:44:05Z) ===
+Apply complete! Resources: 1 added, 1 changed, 1 destroyed.
+Deployed v2 (sha256:cd02eb2bf1ae022b73edce3a8cb56f71d6a5af4978219ad87ce70c887588df39). Run aws/lab.sh endpoint to get the task URL.
+=== VERIFY after v2 ===
+DAY16_SMOKE {"status": "ok", "version": "v2", "model": "claude-haiku-5-5", "provider": "claude", "request_id": "9e9f97df0a744ad28547921f379a8658", "reply": "Theo ghi chú Day 16, việc triển khai chatbot lên cloud gồm các thành phần sau:\n\n**AWS:**\n1. **ECR** lưu container image.\n2. **ECS** lên lịch chạy service.\n3. **Fargate** cung cấp compute.\n4. **CloudWatch** nhận log.\n\n**Google Cloud:*
+=== DEPLOY v1 (2026-11-30T18:47:05Z) ===
+Apply complete! Resources: 1 added, 1 changed, 1 destroyed.
+Deployed v1 (sha256:cd02eb2bf1ae022b73edce3a8cb56f71d6a5af4978219ad87ce70c887588df39). Run aws/lab.sh endpoint to get the task URL.
+=== VERIFY after v1 ===
+DAY16_SMOKE {"status": "ok", "version": "v1", "model": "claude-haiku-5-5", "provider": "claude", "request_id": "52d6f590334f481e8a482048ec1c8eac", "reply": "Theo ghi chú Day 16, quy trình triển khai chatbot lên cloud gồm các thành phần sau:\n\n**AWS:**\n1. **ECR** lưu container image.\n2. **ECS** lập lịch chạy service.\n3. **Fargate** cung cấp compute.\n4. **CloudWatch** nhận logs.\n\n**Google C
+L4_DONE
